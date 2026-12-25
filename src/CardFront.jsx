@@ -1,8 +1,8 @@
 import {useState} from "react";
-import { Heart, ShoppingCart } from "lucide-react";
+import { Heart, ShoppingCart,Ruler } from "lucide-react";
 
 
-const Card = () => {
+const CardFront  = () => {
     
     const [isWishlisted, setIsWishlisted] = useState(false);
 
@@ -37,10 +37,9 @@ const Card = () => {
         
         <>
 
-        <main className="w-full h-screen flex justify-center items-center ">
+        
 
-            <section className=" w-[clamp(20rem,35rem,35rem)] h-[clamp(35rem,45rem,45rem)] rounded-4xl shadow-[.1px_0px_10px_0px] flex flex-col justify-center items-center p-2">
-                
+            <div className="w-full h-full rounded-4xl p-2 flex flex-col">
 
                         <div className=" relative w-full h-[65%] rounded-3xl overflow-hidden">
                             <div className=" absolute top-4 inset-x-4 z-20 flex justify-between items-center">
@@ -81,8 +80,18 @@ const Card = () => {
                                     <span>{products.category}</span>
                                     <span className=" line-through decoration-2  text-red-600 ">  ${products.pricing.originalPrice}</span>
                                 </div>
-                                <p className=" font-[Inter] text-[#69716C] text-sm">{products.plantSize}</p>
-                                <p className=" font-[Inter]  text-[#69716C] text-sm"> Shipping {products.delivery}</p>
+
+                                <p className=" font-[Inter] text-[#69716C] text-sm flex gap-2 items-center">
+                                        {products.plantSize}
+                                        <Ruler
+                                        className="w-4"/>
+                                    
+                                </p>
+
+                                <p className=" font-[Inter]  text-[#69716C] text-sm"> 
+                                    Shipping {products.delivery}
+                                </p>
+
                             </div>
 
                             <hr className="w-full h-0.5 bg-[#69716C] border-0 " />
@@ -102,9 +111,9 @@ const Card = () => {
                         </div>
 
 
-            </section>
+            </div>
 
-        </main>
+        
 
         </>
 
@@ -112,4 +121,4 @@ const Card = () => {
     )
 }
 
-export default Card
+export default CardFront
