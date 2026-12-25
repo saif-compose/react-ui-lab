@@ -2,7 +2,7 @@
 import {Droplets,Sun,Thermometer} from "lucide-react";
 
 
-const CardBack = () => {
+const CardBack = ({onFlip}) => {
 
     const productInfo = {
     description: "A stunning tropical foliage plant known for its large, glossy green leaves with naturally split edges. Its lush appearance adds a refreshing, modern touch to any indoor space, making it a perfect choice for plant lovers.",
@@ -72,7 +72,8 @@ const CardBack = () => {
                     </div>
                 </div>
                 
-                <button className="w-[80%] h-[10%] p-2 rounded-xl flex justify-center items-center gap-2 font-[Inter] text-lg font-bold bg-[#173D2E] text-[#FFFFFF] hover:bg-[#245C38]  transition-all duration-300 ease-out">
+                <button onClick={onFlip}
+                className="w-[80%] h-[10%] p-2 rounded-xl flex justify-center items-center gap-2 font-[Inter] text-lg font-bold bg-[#173D2E] text-[#FFFFFF] hover:bg-[#245C38]  transition-all duration-300 ease-out">
                     View Page
                 </button>
             </div>

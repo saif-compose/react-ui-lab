@@ -2,7 +2,7 @@ import {useState} from "react";
 import { Heart, ShoppingCart,Ruler } from "lucide-react";
 
 
-const CardFront  = () => {
+const CardFront  = ({onFlip}) => {
     
     const [isWishlisted, setIsWishlisted] = useState(false);
 
@@ -102,7 +102,7 @@ const CardFront  = () => {
                                     Add To Cart
                                     { <ShoppingCart size={20} strokeWidth={1.8}/> }
                                 </button>
-                                <button 
+                                <button onClick={onFlip}
                                 className=" w-[35%] h-full p-2 rounded-xl font-[Inter] text-lg font-bold bg-[#D7DCCF] text-[#1F2822] hover:bg-[#C5CEBD] transition-all duration-300 ease-in-out "> 
                                     View Details
                                 </button>

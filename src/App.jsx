@@ -7,7 +7,7 @@ const App = () => {
     <>
 
       {/* <CardFront/> */}
-      <CardBack/>
+      <CardBack></CardBack>
 
     </>
   )
