@@ -2,7 +2,7 @@ import {useState} from "react";
 import { Heart, ShoppingCart,Ruler } from "lucide-react";
 
 
-const CardFront  = ({onFlip}) => {
+const CardFront  = ({Flip, className }) => {
     
     const [isWishlisted, setIsWishlisted] = useState(false);
 
@@ -38,8 +38,8 @@ const CardFront  = ({onFlip}) => {
         <>
 
         
-
-            <div className="w-full h-full rounded-4xl p-2 flex flex-col">
+        <div className={`${className} overflow-hidden shadow-2xl rounded-4xl`}>
+            <div className="w-full h-full rounded-4xl p-2 flex flex-col border-[#F2EFE6] border-2 ">
 
                         <div className=" relative w-full h-[65%] rounded-3xl overflow-hidden">
                             <div className=" absolute top-4 inset-x-4 z-20 flex justify-between items-center">
@@ -102,7 +102,7 @@ const CardFront  = ({onFlip}) => {
                                     Add To Cart
                                     { <ShoppingCart size={20} strokeWidth={1.8}/> }
                                 </button>
-                                <button onClick={onFlip}
+                                <button onClick={Flip}
                                 className=" w-[35%] h-full p-2 rounded-xl font-[Inter] text-lg font-bold bg-[#D7DCCF] text-[#1F2822] hover:bg-[#C5CEBD] transition-all duration-300 ease-in-out "> 
                                     View Details
                                 </button>
@@ -113,7 +113,7 @@ const CardFront  = ({onFlip}) => {
 
             </div>
 
-        
+        </div>
 
         </>
 

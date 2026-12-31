@@ -1,13 +1,12 @@
 
-// import CardFront from "./CardFront"
-import CardBack from "./CardBack"
+import Card from "./Card"
+
 
 const App = () => {
   return (
     <>
 
-      {/* <CardFront/> */}
-      <CardBack></CardBack>
+      <Card/>
 
     </>
   )
